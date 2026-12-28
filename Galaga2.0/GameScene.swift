@@ -12,6 +12,7 @@ class GameScene: SKScene {
     
     private var label : SKLabelNode?
     private var spinnyNode : SKShapeNode?
+    private var player: Player?
     
     override func didMove(to view: SKView) {
         print("Scene size: \(size)")
@@ -20,6 +21,7 @@ class GameScene: SKScene {
         print("Center: \(CGPoint(x: size.width / 2, y: size.height / 2))")
         
         setupBackground()
+        setupPlayer()
         
         // Get label node from scene and store it for use later
         self.label = self.childNode(withName: "//helloLabel") as? SKLabelNode
@@ -61,6 +63,16 @@ class GameScene: SKScene {
         addChild(stars)
     }
     
+    private func setupPlayer() {
+        let newPlayer = Player()
+        
+        newPlayer.size = CGSize(width: 60, height: 60)
+        newPlayer.position = CGPoint(x: 0, y: -size.height * 0.35)
+        
+        addChild(newPlayer)
+        
+        player = newPlayer
+    }
     
     func touchDown(atPoint pos : CGPoint) {
         if let n = self.spinnyNode?.copy() as! SKShapeNode? {

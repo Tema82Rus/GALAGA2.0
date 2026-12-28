@@ -44,6 +44,18 @@
       "children": [
         { "path": "Assets.xcassets", "target-membership": [ "Galaga2.0/resources" ] },
       ],
+    }, {
+      "kind": "group",
+      "path": "Entities",
+      "children": [
+        {
+          "kind": "group",
+          "path": "Player",
+          "children": [
+            { "path": "Player.swift", "target-membership": [ "Galaga2.0/compile-sources" ] },
+          ],
+        },
+      ],
     },
   ],
   "targets": [
