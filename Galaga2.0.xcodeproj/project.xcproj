@@ -38,6 +38,12 @@
       "children": [
         { "path": "<PRODUCTS>/Galaga2.0.app", "id": "BCA0842F30E1A44300E44E1E", "type": "wrapper.application", "index": false },
       ],
+    }, {
+      "kind": "group",
+      "path": "Resources",
+      "children": [
+        { "path": "Assets.xcassets", "target-membership": [ "Galaga2.0/resources" ] },
+      ],
     },
   ],
   "targets": [
@@ -59,11 +65,13 @@
         "DEVELOPMENT_TEAM": "8NK73FDBYV",
         "GENERATE_INFOPLIST_FILE": "YES",
         "INFOPLIST_FILE": "Galaga2.0/Info.plist",
+        "INFOPLIST_KEY_CFBundleDisplayName": "Galaga2.0",
+        "INFOPLIST_KEY_LSApplicationCategoryType": "public.app-category.games",
         "INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents": "YES",
         "INFOPLIST_KEY_UIMainStoryboardFile": "Main",
         "INFOPLIST_KEY_UIStatusBarHidden": "YES",
-        "INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad": "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight",
-        "INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone": "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight",
+        "INFOPLIST_KEY_UISupportedInterfaceOrientations": "UIInterfaceOrientationPortrait",
+        "INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad": "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown",
         "IPHONEOS_DEPLOYMENT_TARGET": "17.0",
         "LD_RUNPATH_SEARCH_PATHS": [
           "$(inherited)",

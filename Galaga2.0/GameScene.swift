@@ -14,6 +14,12 @@ class GameScene: SKScene {
     private var spinnyNode : SKShapeNode?
     
     override func didMove(to view: SKView) {
+        print("Scene size: \(size)")
+        print("Scene frame: \(frame)")
+        print("Scene anchor point: \(anchorPoint)")
+        print("Center: \(CGPoint(x: size.width / 2, y: size.height / 2))")
+        
+        setupBackground()
         
         // Get label node from scene and store it for use later
         self.label = self.childNode(withName: "//helloLabel") as? SKLabelNode
@@ -34,6 +40,25 @@ class GameScene: SKScene {
                                               SKAction.fadeOut(withDuration: 0.5),
                                               SKAction.removeFromParent()]))
         }
+    }
+    
+    // MARK: - Private methods
+    
+    private func setupBackground() {
+        //space
+        let background = SKSpriteNode(imageNamed: "SpaceBackground")
+        background.position = CGPoint(x: 0, y: 0)
+        background.size = self.size
+        background.zPosition = -2
+        
+        //stars
+        let stars = SKSpriteNode(imageNamed: "SpaceBackgroundStars")
+        stars.position = CGPoint(x: 0, y: 0)
+        stars.size = self.size
+        stars.zPosition = -1
+        
+        addChild(background)
+        addChild(stars)
     }
     
     
