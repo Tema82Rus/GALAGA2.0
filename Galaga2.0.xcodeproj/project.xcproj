@@ -13,38 +13,34 @@
   "files": [
     {
       "kind": "group",
+      "path": "App",
+      "children": [
+        { "path": "AppDelegate.swift", "target-membership": [ "Galaga2.0/compile-sources" ] },
+        { "path": "SceneDelegate.swift", "target-membership": [ "Galaga2.0/compile-sources" ] },
+        {
+          "kind": "variant-group",
+          "name": "Main.storyboard",
+          "target-membership": [
+            "Galaga2.0/resources",
+          ],
+          "children": [
+            {
+              "path": "Base.lproj/Main.storyboard",
+            },
+          ],
+        },
+        { "path": "Info.plist" },
+      ],
+    }, {
+      "kind": "group",
       "path": "Documentation",
       "children": [
         { "path": "GDD.md", "target-membership": [ "Galaga2.0/resources" ] },
         { "path": "PROGRESS.md", "target-membership": [ "Galaga2.0/resources" ] },
       ],
-    }, {
-      "kind": "folder",
-      "path": "Galaga2.0",
-      "target-membership": [
-        "Galaga2.0",
-      ],
-      "membership-exceptions": [
-        {
-          "target": "Galaga2.0",
-          "exclusions": [
-            "Info.plist",
-          ],
-        },
-      ],
-    }, {
-      "kind": "group",
-      "name": "Products",
-      "children": [
-        { "path": "<PRODUCTS>/Galaga2.0.app", "id": "BCA0842F30E1A44300E44E1E", "type": "wrapper.application", "index": false },
-      ],
-    }, {
-      "kind": "group",
-      "path": "Resources",
-      "children": [
-        { "path": "Assets.xcassets", "target-membership": [ "Galaga2.0/resources" ] },
-      ],
-    }, {
+    },
+    { "kind": "folder", "path": "Galaga2.0", "target-membership": [ "Galaga2.0" ] },
+    {
       "kind": "group",
       "path": "Entities",
       "children": [
@@ -55,6 +51,18 @@
             { "path": "Player.swift", "target-membership": [ "Galaga2.0/compile-sources" ] },
           ],
         },
+      ],
+    }, {
+      "kind": "group",
+      "path": "Resources",
+      "children": [
+        { "path": "Assets.xcassets", "target-membership": [ "Galaga2.0/resources" ] },
+      ],
+    }, {
+      "kind": "group",
+      "name": "Products",
+      "children": [
+        { "path": "<PRODUCTS>/Galaga2.0.app", "id": "BCA0842F30E1A44300E44E1E", "type": "wrapper.application", "index": false },
       ],
     },
   ],
@@ -76,7 +84,7 @@
         "CURRENT_PROJECT_VERSION": "1",
         "DEVELOPMENT_TEAM": "8NK73FDBYV",
         "GENERATE_INFOPLIST_FILE": "YES",
-        "INFOPLIST_FILE": "Galaga2.0/Info.plist",
+        "INFOPLIST_FILE": "App/Info.plist",
         "INFOPLIST_KEY_CFBundleDisplayName": "Galaga2.0",
         "INFOPLIST_KEY_LSApplicationCategoryType": "public.app-category.games",
         "INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents": "YES",
