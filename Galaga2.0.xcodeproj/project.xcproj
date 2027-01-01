@@ -48,6 +48,7 @@
           "kind": "group",
           "path": "Player",
           "children": [
+            { "path": "Projectile.swift", "target-membership": [ "Galaga2.0/compile-sources" ] },
             { "path": "Player.swift", "target-membership": [ "Galaga2.0/compile-sources" ] },
           ],
         },

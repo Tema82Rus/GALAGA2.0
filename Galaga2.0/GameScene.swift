@@ -26,7 +26,7 @@ class GameScene: SKScene {
         
         setupBackground()
         setupPlayer()
-        
+        player?.startShooting()
     }
     
     override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
@@ -50,20 +50,11 @@ class GameScene: SKScene {
     // MARK: - Private methods
     
     private func setupBackground() {
-        //space
         let background = SKSpriteNode(imageNamed: "SpaceBackground")
         background.position = CGPoint(x: 0, y: 0)
         background.size = self.size
         background.zPosition = -2
-        
-        //stars
-        let stars = SKSpriteNode(imageNamed: "SpaceBackgroundStars")
-        stars.position = CGPoint(x: 0, y: 0)
-        stars.size = self.size
-        stars.zPosition = -1
-        
         addChild(background)
-        addChild(stars)
     }
     
     private func setupPlayer() {
